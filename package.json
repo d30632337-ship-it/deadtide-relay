@@ -1,0 +1,12 @@
+{
+  "name": "deadtide-online-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node relay_server.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
